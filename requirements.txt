@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-ollama
+langchain-groq
+langgraph
+psycopg2-binary
+python-dotenv
+fastapi
+uvicorn
+python-multipart
+twilio
+qdrant-client
+redis
+langfuse

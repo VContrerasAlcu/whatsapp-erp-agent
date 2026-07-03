@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.db
+llm_cache.db
+semantic_cache.json
